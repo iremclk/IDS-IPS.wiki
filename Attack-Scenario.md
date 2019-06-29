@@ -1,5 +1,3 @@
-# Attack Scenario
-
 <img src="https://github.com/iremclk/IDS-IPS/blob/master/img/1.png" width="600">
 
 ## Machines used in Application
