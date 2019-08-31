@@ -1,6 +1,7 @@
 * Setup ubuntu virtual machine
 * Setup Apache2 Webserver
 * Enable http basic authentication
+![](img/6.png)
 * Create HTTP credentials(username=web and passwod=web)
 * Configure Networking
   * eth0 :
