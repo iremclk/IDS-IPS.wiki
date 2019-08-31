@@ -1,7 +1,15 @@
-* Setup ubuntu virtual machine.
+* Setup ubuntu virtual machine
 * Setup Apache2 Webserver
-  *  Enable http basic authentication.
+* Enable http basic authentication
 * Create HTTP credentials(username=web and passwod=web)
 * Configure Networking
   * eth0 :
-    * Static ip:192.168.248.2
+    * Static IP: 192.168.248.2
+    * Netmask: 255.255.255.0
+    * Gateway: 192ç168.248.1
+*Disable network adapter 2(NAT)
+*Reboot
+*Start Apache Webserver
+
+
+
