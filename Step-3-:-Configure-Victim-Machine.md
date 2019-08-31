@@ -2,6 +2,7 @@
 * Setup Apache2 Webserver
 * Enable http basic authentication
 <img src="https://github.com/iremclk/IDS-IPS/blob/master/img/6.png" width="600">
+
 * Create HTTP credentials(username=web and passwod=web)
 * Configure Networking
   * eth0 :
