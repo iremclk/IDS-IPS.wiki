@@ -6,10 +6,10 @@
   * eth0 :
     * Static IP: 192.168.248.2
     * Netmask: 255.255.255.0
-    * Gateway: 192ç168.248.1
-*Disable network adapter 2(NAT)
-*Reboot
-*Start Apache Webserver
+    * Gateway: 192.168.248.1
+* Disable network adapter 2(NAT)
+* Reboot
+* Start Apache Webserver
 
 
 
